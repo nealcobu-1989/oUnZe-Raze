@@ -5,8 +5,8 @@
 # Usage: [TARGET=switch1] build.sh [configure] [clean] [nopackage]
 # Every step is incremental: sources, host tools, OpenAL and the build tree are kept between runs.
 set -o pipefail
-HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)            # engines/raze in our repository
-BASE=${BASE:-$HERE/../../work/raze}                                # work area: sources, build trees, result
+HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)            # this repository
+BASE=${BASE:-$HERE/work}                                # work area: sources, build trees, result
 DEVKITPRO=${DEVKITPRO:-/opt/devkitpro}
 
 # Pinned upstream sources. The patches are written against exactly these.

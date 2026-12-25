@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Builds Raze's host tools (lemon, zipdir) with the PC's own compiler, for the cross build.
-# Usage: cmake -S engines/raze/host -B build/host -DRAZE_SRC=<raze source tree>
+# Usage: cmake -S host -B build/host -DRAZE_SRC=<raze source tree>
 cmake_minimum_required(VERSION 3.16)
 project(raze_host_tools C CXX)
 if(NOT RAZE_SRC)

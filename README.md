@@ -1,8 +1,10 @@
+<img src="docs/icon.jpg" alt="oUnZe Raze icon" width="128" align="right">
+
 # oUnZe Raze
 
 **Blood, Duke Nukem 3D, Shadow Warrior, Redneck Rampage, Exhumed / PowerSlave, NAM and World War II GI on the Nintendo Switch 2**, with [Raze](https://github.com/ZDoom/Raze) and Vulkan.
 
-[All the ports](../../README.md) · [Downloads](https://github.com/nealcobu-1989/oUnZeDoom/releases) · [Credits](#thanks)
+[Español](README.es.md) · [The other ports](#the-other-ports) · [Downloads](https://github.com/nealcobu-1989/oUnZe-Raze/releases) · [Credits](#thanks)
 
 > Unofficial, and without game data: you need your own copy. Please report problems with this port here.
 
@@ -12,7 +14,7 @@
 2. Make one folder per game in `sdmc:/switch/raze/games/` and copy each game into its own.
 3. Open it from the homebrew menu.
 
-[Game files](../../docs/GAME-FILES.md#ounze-raze) lists what to copy, with sizes, and which editions work ([en español](../../docs/GAME-FILES.es.md#ounze-raze)).
+[Game files](docs/GAME-FILES.md) lists what to copy, with sizes, and which editions work ([en español](docs/GAME-FILES.es.md)).
 
 ## What it does
 
@@ -37,7 +39,7 @@ Raze shares its foundations with UZDoom, so this port started from oUnZeDoom's p
 - **Blood: Refreshed Supply** keeps its episode and map titles in a file of its own engine. A small script,
   [`scripts/kexloc2csv.py`](scripts/kexloc2csv.py), turns yours into a table that Raze can read.
 
-To build it, see [BUILDING.md](../../BUILDING.md). Settings, controls and logs: [README-SD.txt](README-SD.txt).
+To build it, see [BUILDING.md](BUILDING.md). Settings, controls and logs: [README-SD.txt](README-SD.txt).
 
 ## Thanks
 
@@ -53,3 +55,17 @@ Raze's own code is GPL-2.0. The code that comes from the Build engine is under K
 files in this folder are GPL-3.0-or-later or LGPL-2.0-or-later, as each one says. As an additional permission, their
 authors allow combining them with code under the BUILD licence and distributing the result, as this port does.
 
+## Made with Claude
+
+This port was developed with **Claude**, Anthropic's AI model. Claude wrote most of the code, the patches, the build scripts
+and the documentation. The project's maintainer directed the work, decided what the port should be, and tested it on a real
+Switch 2.
+
+## The other ports
+
+- [oUnZeDoom](https://github.com/nealcobu-1989/oUnZeDoom): Doom, Heretic, Hexen, Strife and mods
+- [oUnZe-Quake](https://github.com/nealcobu-1989/oUnZe-Quake): Quake
+- [oUnZe-Quake2](https://github.com/nealcobu-1989/oUnZe-Quake2): Quake II
+- [oUnZe-Hexen2](https://github.com/nealcobu-1989/oUnZe-Hexen2): Hexen II
+- [oUnZe-RTCW](https://github.com/nealcobu-1989/oUnZe-RTCW): Return to Castle Wolfenstein
+- [libounze](https://github.com/nealcobu-1989/libounze): the library they share, for anyone porting another engine
